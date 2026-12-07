@@ -1,4 +1,4 @@
-# 📊 Power BI Assignment 2 – Business Performance Dashboard
+# 📊 PowerBI-Business-Performance-Dashboard
 
 > A single-page Power BI dashboard that analyses **country-wise orders**, **order trends over time** and **layoff distribution**, built with charts, a calculated column and DAX measures.
 
